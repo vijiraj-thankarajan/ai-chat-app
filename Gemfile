@@ -65,5 +65,5 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "ruby_llm", "~> 1.15"
+gem "ruby_llm", "~> 1.16"
 gem 'pg'
